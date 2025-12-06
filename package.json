@@ -1,0 +1,14 @@
+{
+    "name": "polymarket-trading-bot-js",
+    "version": "1.0.0",
+    "description": "Automated trading bot for Polymarket prediction markets using CLOB API and JavaScript.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "ethers": "^6.10.0",
+        "@polymarket/clob-client": "^4.0.0",
+        "dotenv": "^16.4.1"
+    }
+}
